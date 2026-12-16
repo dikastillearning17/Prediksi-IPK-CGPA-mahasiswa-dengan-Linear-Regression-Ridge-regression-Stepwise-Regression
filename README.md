@@ -146,21 +146,26 @@ Proyek ini menggunakan:
 ## Struktur Proyek
 
 ```text
-analisis-regresi-prediksi-cgpa/
+Prediksi-IPK-CGPA-mahasiswa-dengan-Linear-Regression-Ridge-regression-Stepwise-Regression/
 │
 ├── README.md
-├── notebook/
-│   └── analisis_regresi_cgpa.ipynb
+│
+├── notebooks/
+│   └── UAS_ANMUL__FIXipynb.ipynb
+│
 ├── data/
-│   └── mentah/
+│   └── raw/
 │       └── Student_Depression_Dataset_fix.csv
-├── hasil/
-│   ├── grafik/
-│   └── tabel/
+│
+├── results/
+│   ├── figures/
+│   └── tables/
+│
 ├── requirements.txt
+│
 ├── .gitignore
-└── LICENSE
-```
+│
+└── LICENSE```
 
 ## Cara Menjalankan Proyek
 
